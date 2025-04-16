@@ -120,5 +120,59 @@
       <td>Positive test case</td>
       <td>Passed</td>
     </tr>
+    <tr>
+      <td>TE1</td>
+      <td>Verify presence of graph in DetailPage</td>
+      <td>
+        1. Run both backend and frontend server<br>
+        2. Run the script inside the e2e_test folder<br>
+        3. The script will open the browser of HomePage and go into DetailPage<br>
+        4. Check the existence of the graph inside the DetailPage
+      </td>
+      <td>
+        Having a working frontend and backend
+      </td>
+      <td>BTS in search query HomePage</td>
+      <td>Graph existence</td>
+      <td>Graph existence</td>
+      <td>Positive test case</td>
+      <td>Passed</td>
+    </tr>
+    <tr>
+      <td>TE2</td>
+      <td>Verify correctness of labels in the graph in DetailPage</td>
+      <td>
+        1. Run both backend and frontend server<br>
+        2. Run the script inside the e2e_test folder<br>
+        3. The script will open the browser of HomePage and go into DetailPage<br>
+        4. Check the labels of the graph
+      </td>
+      <td>
+        Having a working frontend and backend
+      </td>
+      <td>BTS in search query HomePage</td>
+      <td>X-axis label = Time (Hour) Y-axis label = Passenger Count</td>
+      <td>X-axis label = Time (Hour) Y-axis label = Passenger Count</td>
+      <td>Positive test case</td>
+      <td>Passed</td>
+    </tr>
+    <tr>
+      <td>TE3</td>
+      <td>Verify correctness of labels in the graph in DetailPage after changing dropdown option</td>
+      <td>
+        1. Run both backend and frontend server<br>
+        2. Run the script inside the e2e_test folder<br>
+        3. The script will open the browser of HomePage and go into DetailPage<br>
+        4. Change the dropdown option and check the labels of the graph
+      </td>
+      <td>
+        Having a working frontend and backend
+      </td>
+      <td>BTS in search query HomePage</td>
+      <td>X-axis label = Time (Hour) Y-axis label = selected attribute</td>
+      <td>X-axis label = Time (Hour) Y-axis label = selected attribute</td>
+      <td>Positive test case</td>
+      <td>Passed</td>
+    </tr>
   </tbody>
 </table>
