@@ -57,7 +57,7 @@
       <td>Frontend</td>
     </tr>
     <tr>
-      <td>T-F4</td>
+      <td>TF4</td>
       <td>Navigates to detail page on View button click</td>
       <td>Enter the HomePage then press View button in the train line card</td>
       <td>
