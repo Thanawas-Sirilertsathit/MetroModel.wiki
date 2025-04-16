@@ -27,6 +27,12 @@ This document is outline for testing Metro Model software. The goal is to valida
 * Models: Predicting and mapping
 * End to End: Graph rendering and labels checking
 
+## Test Types
+* Functional testing: Verify application features
+* E2E testing: Simulate flow from frontend to backend
+* Positive testing: Ensure correct behavior
+* Negative testing: Verify system to handle edge input or invalid input
+
 ## Test Cases Summary
 
 ID | Description | Test Type | Status
@@ -35,9 +41,9 @@ TF1 | Renders all train lines on HomePage | Functional / Positive | Passed
 TF2 | Filters train lines with a search query | Functional / Positive | Passed
 TF3 | Displays “no result” message on invalid search | Functional / Negative | Passed
 TF4 | Navigates to detail page on "View" button click | Functional / Positive | Passed
-TM1 | Naive Bayes model prediction test | Model / Positive | Passed
-TM2 | Mapping results using Quantile Regression | Model / Positive | Passed
-TM3 | Predict Passenger Count using Quantile Regression | Model / Positive | Passed
+TM1 | Naive Bayes model prediction test | Functional / Positive | Passed
+TM2 | Mapping results using Quantile Regression | Functional / Positive | Passed
+TM3 | Predict Passenger Count using Quantile Regression | Functional / Positive | Passed
 TE1 | Verify graph presence on DetailPage | E2E / Positive | Passed
 TE2 | Validate graph labels | E2E / Positive | Passed
 TE3 | Validate updated labels after dropdown change | E2E / Positive | Passed
