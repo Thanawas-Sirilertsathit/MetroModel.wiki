@@ -10,6 +10,7 @@
       <th>Actual Result</th>
       <th>Test Type</th>
       <th>Status</th>
+      <th>Test Scenario</th>
     </tr>
   </thead>
   <tbody>
@@ -23,6 +24,7 @@
       <td>8 for all train line cards</td>
       <td>Positive test case</td>
       <td>Passed</td>
+      <td>Frontend</td>
     </tr>
     <tr>
       <td>TF2</td>
@@ -37,6 +39,7 @@
       <td>Card with title = BTS (Green line) remains in the page</td>
       <td>Positive test case</td>
       <td>Passed</td>
+      <td>Frontend</td>
     </tr>
     <tr>
       <td>TF3</td>
@@ -51,6 +54,7 @@
       <td>Card with title = No matching train line found! remains in the page</td>
       <td>Negative test case</td>
       <td>Passed</td>
+      <td>Frontend</td>
     </tr>
     <tr>
       <td>T-F4</td>
@@ -65,6 +69,7 @@
       <td>Navigate to /detail/1</td>
       <td>Positive test case</td>
       <td>Passed</td>
+      <td>Frontend</td>
     </tr>
     <tr>
       <td>TM1</td>
@@ -82,6 +87,7 @@
       <td>The result array with length equals to EXAMPLE_DATA</td>
       <td>Positive test case</td>
       <td>Passed</td>
+      <td>Models</td>
     </tr>
     <tr>
       <td>TM2</td>
@@ -100,6 +106,7 @@
       <td>Column Passenger Rating appears in the output</td>
       <td>Positive test case</td>
       <td>Passed</td>
+      <td>Models</td>
     </tr>
     <tr>
       <td>TM3</td>
@@ -119,6 +126,7 @@
       <td>The result array with length equals to EXAMPLE_DATA</td>
       <td>Positive test case</td>
       <td>Passed</td>
+      <td>Models</td>
     </tr>
     <tr>
       <td>TE1</td>
@@ -137,6 +145,7 @@
       <td>Graph existence</td>
       <td>Positive test case</td>
       <td>Passed</td>
+      <td>End to End</td>
     </tr>
     <tr>
       <td>TE2</td>
@@ -155,6 +164,7 @@
       <td>X-axis label = Time (Hour) Y-axis label = Passenger Count</td>
       <td>Positive test case</td>
       <td>Passed</td>
+      <td>End to End</td>
     </tr>
     <tr>
       <td>TE3</td>
@@ -173,6 +183,7 @@
       <td>X-axis label = Time (Hour) Y-axis label = selected attribute</td>
       <td>Positive test case</td>
       <td>Passed</td>
+      <td>End to End</td>
     </tr>
   </tbody>
 </table>
