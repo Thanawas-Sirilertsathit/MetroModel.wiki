@@ -21,6 +21,12 @@ Verify the behavior of HomePage
 * 1 card of train line after using search
 * 1 card shows No matching train line
 * Navigate to detail page
+
+## Test cases
+
+* TF1
+* TF2
+* TF3
  
 # Test Scenario: Models
 
@@ -46,6 +52,12 @@ Verify the behavior of Data analytics models
 * Passenger Rating column
 * The same size array with the original dataframe with prediction value of Passenger Count
  
+## Test cases
+
+* TM1
+* TM2
+* TM3
+
 # Test Scenario: End to End
 
 Verify the graph in DetailPage
@@ -70,3 +82,9 @@ Verify the graph in DetailPage
 * Graph existence
 * X-axis label = Time (Hour) Y-axis label = Passenger Count
 * X-axis label = Time (Hour) Y-axis label = selected attribute
+
+## Test cases
+
+* TE1
+* TE2
+* TE3
