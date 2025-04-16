@@ -7,3 +7,4 @@ A web application that integrates with Data Analytics models for predicting numb
 * [[Test Plan]]
 * [[Test Scenarios]]
 * [[Test Cases]]
+* [[Use Case Diagram]]
