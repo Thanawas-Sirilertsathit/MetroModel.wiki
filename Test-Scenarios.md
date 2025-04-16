@@ -1,4 +1,6 @@
-# Test Scenario Frontend
+# Test Scenario: Frontend
+
+Verify the behavior of HomePage
 
 ## Description
 
@@ -19,4 +21,28 @@
 * 1 card of train line after using search
 * 1 card shows No matching train line
 * Navigate to detail page
+ 
+# Test Scenario: Models
+
+Verify the behavior of Data analytics models
+
+## Description
+
+### Preconditions
+
+* Having Naive Bayes and Quantile Regression models of train line.
+
+### Steps
+
+* Create instance of models
+* Train the models
+* Predict the value using Naive Bayes
+* Map the value by rating
+* Predict the value using Quantile Regression
+
+### Expected result
+
+* The same size array with the original dataframe with prediction value of Passenger Rating
+* Passenger Rating column
+* The same size array with the original dataframe with prediction value of Passenger Count
  
