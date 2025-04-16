@@ -30,7 +30,7 @@ This document is outline for testing Metro Model software. The goal is to valida
 ## Test Types
 * Functional testing: Verify application features
 * E2E testing: Simulate flow from frontend to backend
-* Positive testing: Ensure correct behavior
+* Positive testing: Ensure correct behavior with valid input
 * Negative testing: Verify system to handle edge input or invalid input
 
 ## Test Cases Summary
