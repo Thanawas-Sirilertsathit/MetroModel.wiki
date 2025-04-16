@@ -46,3 +46,27 @@ Verify the behavior of Data analytics models
 * Passenger Rating column
 * The same size array with the original dataframe with prediction value of Passenger Count
  
+# Test Scenario: End to End
+
+Verify the graph in DetailPage
+
+## Description
+
+### Preconditions
+
+* Have a running backend and frontend in the background.
+
+### Steps
+
+* Open the HomePage
+* Search for train line
+* Go into DetailPage using View button
+* Check the graph
+* Check the graph labels
+* Change the dropdown option and check the graph labels
+
+### Expected result
+
+* Graph existence
+* X-axis label = Time (Hour) Y-axis label = Passenger Count
+* X-axis label = Time (Hour) Y-axis label = selected attribute
