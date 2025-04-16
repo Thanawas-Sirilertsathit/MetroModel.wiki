@@ -69,11 +69,13 @@
     <tr>
       <td>TM1</td>
       <td>Naive Bayes prediction test for a train line</td>
-      <td>Use Naive Bayes model to predict and get the result successfully</td>
       <td>
         1. Create a Naive Bayes model such as ARLNaiveBayes<br>
         2. Train the model<br>
         3. Input the EXAMPLE_DATA and use it to predict the result
+      </td>
+      <td>
+        Having a working Naive Bayes model
       </td>
       <td>EXAMPLE_DATA in constant.py</td>
       <td>The result array with length equals to EXAMPLE_DATA</td>
@@ -84,12 +86,14 @@
     <tr>
       <td>TM2</td>
       <td>Rating map for Quantile Regression test for a train line</td>
-      <td>Use Naive Bayes model to predict and get the result then use Quantile Regression model to map the rating into the dataframe</td>
       <td>
         1. Create a Naive Bayes model such as ARLNaiveBayes<br>
         2. Train the model<br>
         3. Input the EXAMPLE_DATA and use it to predict the result<br>
         4. Use the output from Naive Bayes to put into the Quantile Regression for mapping the result
+      </td>
+      <td>
+        Having a working Naive Bayes and Quantile Regression model
       </td>
       <td>EXAMPLE_DATA in constant.py</td>
       <td>Column Passenger Rating appears in the output</td>
@@ -100,13 +104,15 @@
     <tr>
       <td>TM3</td>
       <td>Quantile Regression prediction test for a train line</td>
-      <td>Use Naive Bayes model to predict and get the result then use Quantile Regression model to map the rating into the dataframe then use it to predict the result</td>
       <td>
         1. Create a Naive Bayes model such as ARLNaiveBayes<br>
         2. Train the model<br>
         3. Input the EXAMPLE_DATA and use it to predict the result<br>
         4. Use the output from Naive Bayes to put into the Quantile Regression for mapping the result<br>
         5. Use the output of Quantile Regression to predict the value of Passenger Count
+      </td>
+      <td>
+        Having a working Naive Bayes and Quantile Regression model
       </td>
       <td>EXAMPLE_DATA in constant.py</td>
       <td>The result array with length equals to EXAMPLE_DATA</td>
