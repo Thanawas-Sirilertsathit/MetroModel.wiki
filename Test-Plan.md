@@ -27,6 +27,11 @@ This document is outline for testing Metro Model software. The goal is to valida
 * Models: Predicting and mapping
 * End to End: Graph rendering and labels checking
 
+## Test Approach
+
+* For Frontend and Models, tests will be conducted automatically by Github CI (Github workflow).
+* For E2E test, test will be conducted manually to run but it will verify automatically.
+
 ## Test Types
 * Functional testing: Verify application features
 * E2E testing: Simulate flow from frontend to backend
