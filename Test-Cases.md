@@ -105,7 +105,7 @@
         1. Create a Naive Bayes model such as ARLNaiveBayes<br>
         2. Train the model<br>
         3. Input the EXAMPLE_DATA and use it to predict the result<br>
-        4. Use the output from Naive Bayes to put into the Quantile Regression for mapping the result
+        4. Use the output from Naive Bayes to put into the Quantile Regression for mapping the result<br>
         5. Use the output of Quantile Regression to predict the value of Passenger Count
       </td>
       <td>EXAMPLE_DATA in constant.py</td>
