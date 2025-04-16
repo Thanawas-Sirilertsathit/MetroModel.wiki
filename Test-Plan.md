@@ -47,3 +47,11 @@ TM3 | Predict Passenger Count using Quantile Regression | Functional / Positive 
 TE1 | Verify graph presence on DetailPage | E2E / Positive | Passed
 TE2 | Validate graph labels | E2E / Positive | Passed
 TE3 | Validate updated labels after dropdown change | E2E / Positive | Passed
+
+## Test Environment
+
+* Frontend: Vue server and components
+* Backend: Django server
+* Test Data: EXAMPLE_DATA in constant.py
+* Tools for E2E testing: Selenium and script in e2e_test folder
+* Github CI: Vitest and Unittest (Github workflow)
