@@ -14,7 +14,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>T-F1</td>
+      <td>TF1</td>
       <td>Renders all train lines when enter the HomePage</td>
       <td>Enter the HomePage and count the number of train line cards</td>
       <td>Train lines are cards and listed in the HomePage</td>
@@ -25,7 +25,7 @@
       <td>Passed</td>
     </tr>
     <tr>
-      <td>T-F2</td>
+      <td>TF2</td>
       <td>Filters train lines based on search query</td>
       <td>Enter the HomePage and type in Search box at the top right</td>
       <td>
@@ -39,7 +39,7 @@
       <td>Passed</td>
     </tr>
     <tr>
-      <td>T-F3</td>
+      <td>TF3</td>
       <td>Shows no results message when no match</td>
       <td>Enter the HomePage and type in Search box at the top right</td>
       <td>
@@ -67,7 +67,7 @@
       <td>Passed</td>
     </tr>
     <tr>
-      <td>T-M1</td>
+      <td>TM1</td>
       <td>Naive Bayes prediction test for a train line</td>
       <td>Use Naive Bayes model to predict and get the result successfully</td>
       <td>
@@ -82,7 +82,7 @@
       <td>Passed</td>
     </tr>
     <tr>
-      <td>T-M2</td>
+      <td>TM2</td>
       <td>Rating map for Quantile Regression test for a train line</td>
       <td>Use Naive Bayes model to predict and get the result then use Quantile Regression model to map the rating into the dataframe</td>
       <td>
@@ -98,7 +98,7 @@
       <td>Passed</td>
     </tr>
     <tr>
-      <td>T-M3</td>
+      <td>TM3</td>
       <td>Quantile Regression prediction test for a train line</td>
       <td>Use Naive Bayes model to predict and get the result then use Quantile Regression model to map the rating into the dataframe then use it to predict the result</td>
       <td>
