@@ -22,7 +22,7 @@ Verify the behavior of HomePage
 * 1 card shows No matching train line
 * Navigate to detail page
 
-## Test cases
+## Test cases involved
 
 * TF1
 * TF2
@@ -52,7 +52,7 @@ Verify the behavior of Data analytics models
 * Passenger Rating column
 * The same size array with the original dataframe with prediction value of Passenger Count
  
-## Test cases
+## Test cases involved
 
 * TM1
 * TM2
@@ -83,7 +83,7 @@ Verify the graph in DetailPage
 * X-axis label = Time (Hour) Y-axis label = Passenger Count
 * X-axis label = Time (Hour) Y-axis label = selected attribute
 
-## Test cases
+## Test cases involved
 
 * TE1
 * TE2
