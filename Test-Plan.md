@@ -27,6 +27,11 @@ This document is outline for testing Metro Model software. The goal is to valida
 * Models: Predicting and mapping
 * End to End: Graph rendering and labels checking
 
+## Automatic testing tools involved
+* Selenium
+* Python unittest
+* Vitest
+
 ## Test Approach
 
 * For Frontend and Models, tests will be conducted automatically by Github CI (Github workflow).
