@@ -4,7 +4,7 @@ This UML class diagram shows the structure and relationships among backend compo
 
 ---
 
-## 📄 Diagram
+
 
 ![UML Diagram](https://raw.githubusercontent.com/Thanawas-Sirilertsathit/MetroModel/refs/heads/main/uml_class.svg)
 
