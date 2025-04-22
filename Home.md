@@ -10,3 +10,4 @@ A web application that integrates with Data Analytics models for predicting numb
 * [[Use Case Diagram]]
 * [[UML Class Diagram]]
 * [[Sequence Diagram]]
+* [[Data Integration Diagram]]
