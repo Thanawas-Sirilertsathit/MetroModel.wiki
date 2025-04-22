@@ -1,0 +1,1 @@
+![Data integration diagram](data_integration_diagram.png)
